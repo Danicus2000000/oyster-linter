@@ -6,7 +6,7 @@
   "publisher": "AnActualPan",
   "version": "2.2.4",
   "engines": {
-    "vscode": "^1.146.0"
+    "vscode": "^1.150.0"
   },
   "categories": [
     "Linters"
@@ -59,6 +59,6 @@
   },
   "allowScripts": {
     "keytar@7.9.0": true,
-    "@vscode/vsce-sign@2.1.0": true
+    "@vscode/vsce-sign@2.1.1": true
   }
 }
